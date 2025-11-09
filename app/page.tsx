@@ -14,12 +14,17 @@ import {
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import Link from "next/link"
+import { useUser } from "./common/userData"
 
 export default function Login() {
   const [form, setForm] = useState({ email: "", password: "" })
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState("")
+  const { user } = useUser()
 
+  if (user) {
+    window.location.href = "/dashboard"
+  }
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
