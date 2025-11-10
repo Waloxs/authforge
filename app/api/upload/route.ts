@@ -11,6 +11,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: "Arquivo ou ID ausente" }, { status: 400 });
     }
 
+
     /////////// convertendo o arquivo em base64
     //O navegador e o JSON só entendem texto
     //e a imagem é binário (bytes)

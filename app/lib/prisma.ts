@@ -1,5 +1,7 @@
-import { PrismaClient } from '@prisma/client'
+import dotenv from "dotenv";
+dotenv.config();
 
-let prisma = new PrismaClient()
+import { PrismaClient } from "@prisma/client";
 
-export default prisma
+const prisma = new PrismaClient();
+export default prisma;
