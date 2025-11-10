@@ -30,7 +30,6 @@ export default function Dashboard() {
 
       const response = await axios.post("/api/upload", formData);
 
-      console.log("Upload bem-sucedido:", response.data);
 
       setUserImage(response.data.image);
 
